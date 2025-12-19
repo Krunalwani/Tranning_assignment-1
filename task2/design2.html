@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff;
+}
+
+.container {
+    width: 95%;
+    margin: 20px auto;
+    border: 2px solid #000;
+    padding: 15px;
+}
+
+/* Header */
+.header {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.logo {
+    width: 140px;
+    height: 120px;
+    background: #4fa37f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.header-right {
+    flex: 1;
+}
+
+.top-bar {
+    height: 35px;
+    background: #4fa37f;
+    margin-bottom: 10px;
+}
+
+.search-box {
+    height: 30px;
+    width: 40%;
+    border: 2px solid #000;
+    margin-bottom: 10px;
+}
+
+.menu-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.menu-buttons .btn {
+    width: 70px;
+    height: 20px;
+    background: #4fa37f;
+}
+
+/* Main Section */
+.main {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.sidebar {
+    width: 180px;
+    height: 280px;
+    border: 2px solid #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.content {
+    flex: 1;
+    height: 280px;
+    border: 2px solid #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+/* White Space */
+.whitespace {
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+}
+
+/* Footer */
+.footer {
+    height: 40px;
+    background: #4fa37f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <div class="header">
+        <div class="logo">LOGO</div>
+
+        <div class="header-right">
+            <div class="top-bar"></div>
+            <div class="search-box"></div>
+
+            <div class="menu-buttons">
+                <div class="btn"></div>
+                <div class="btn"></div>
+                <div class="btn"></div>
+                <div class="btn"></div>
+                <div class="btn"></div>
+                <div class="btn"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Section -->
+    <div class="main">
+        <div class="sidebar">Navigation</div>
+        <div class="content">Content</div>
+    </div>
+
+    <!-- White Space -->
+    <div class="whitespace">White Space</div>
+
+    <!-- Footer -->
+    <div class="footer">Footer</div>
+
+</div>
+
+</body>
+</html>
